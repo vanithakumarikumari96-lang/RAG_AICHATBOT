@@ -1,0 +1,10 @@
+Company: TechNova Solutions
+TechNova Solutions is a software company based in Chennai, India. It was founded in 2018 by Sakthi and two friends.
+
+Working hours: Monday to Friday, 9:30 AM to 6:30 PM. Saturday and Sunday are holidays.
+
+Leave policy: Every employee gets 12 casual leaves and 10 sick leaves per year. Unused casual leaves can be carried forward up to 5 days.
+
+Support: For any issue, email support@technova.example or call 044-0000-0000 between 10 AM and 5 PM.
+
+Products: TechNova builds three products - NovaChat (customer support chatbot), NovaCRM (sales tracking) and NovaDocs (document management).
