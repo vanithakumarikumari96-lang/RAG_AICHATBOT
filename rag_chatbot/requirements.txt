@@ -1,3 +1,6 @@
+streamlit
 google-genai
 numpy
 pypdf
+python-dotenv
+reportlab
